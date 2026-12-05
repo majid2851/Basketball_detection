@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+output/
+weights/
+*.pt
+*.mp4
+.idea/
+.pytest_cache/
+.DS_Store
